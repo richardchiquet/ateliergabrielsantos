@@ -19,7 +19,7 @@
     "react-dom": "^19.3.1",
     "react-icons": "^5.7.0",
     "react-router": "^8.5.3",
-    "react-tooltip": "^5.30.0",
+    "react-tooltip": "^6.0.13",
     "signal-exit": "^4.1.0",
     "swiper": "^14.5.0",
     "tailwindcss": "^4.1.17"
